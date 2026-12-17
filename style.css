@@ -109,21 +109,6 @@ button { font: inherit; color: inherit; }
 .rise { opacity: 0; animation: qrise 0.8s ease forwards; }
 @keyframes qrise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 
-/* Scroll intro (JS on, motion allowed): the Q draws, the name appears, then
-   the hero settles. One screen of scrolling; Skip jumps to the end. */
-.q-star { display: none; }
-.intro-skip { position: absolute; left: 20px; top: 20px; z-index: 6; padding: 12px 14px; background: none; border: 0; cursor: pointer; font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); text-decoration: underline; text-underline-offset: 4px; }
-.intro-hint { position: absolute; left: 0; right: 0; bottom: 34px; font-family: var(--display); font-weight: 600; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); animation: hint 1.6s ease-in-out infinite; }
-@keyframes hint { 50% { transform: translateY(6px); } }
-.js .hero { height: 200vh; height: 200svh; }
-.js .hero-stage { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 0; }
-.js .hero .qd { animation: none; stroke-dashoffset: 0; }
-.js .hero .rise { animation: none; opacity: var(--fin, 0); transform: translateY(calc((1 - var(--fin, 0)) * 18px)); }
-.js .hero-stage:not(.settled) .hero-form { pointer-events: none; }
-.js .hero .wordmark { transform: translate(var(--wx, 0px), var(--wy, 0px)) scale(var(--ws, 1)); }
-.js .hero .wordmark path.qd { opacity: 0; }
-.js .q-star { display: block; transform-box: view-box; transform-origin: 85px 96.5px; }
-
 /* App Store badge (Apple's black badge, unmodified) */
 .badge { display: inline-block; line-height: 0; }
 .badge img { display: block; height: 48px; width: auto; }
