@@ -166,10 +166,8 @@ button { font: inherit; color: inherit; }
 .faq details p a { color: var(--cream); }
 
 /* Final CTA + footer */
-.join { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; padding: 90px 20px; text-align: center; }
-.join h2 { font-size: clamp(48px, 8.5vw, 120px); line-height: 0.9; }
-.perks { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; padding: 0; margin: 0; list-style: none; font-size: 16px; color: var(--body); }
-.perks li { display: flex; align-items: center; gap: 8px; }
+.download { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; padding: 90px 20px; text-align: center; }
+.download h2 { font-size: clamp(48px, 8.5vw, 120px); line-height: 0.9; }
 .ps { max-width: 560px; font-size: 15px; line-height: 1.6; color: var(--muted); }
 .ps strong { color: var(--body); }
 footer { padding: 56px 20px 40px; }
