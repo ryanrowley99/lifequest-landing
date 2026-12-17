@@ -123,7 +123,6 @@ button { font: inherit; color: inherit; }
 .stat-t { font-size: 17px; color: var(--body); }
 .stat-s { margin-top: auto; padding-top: 6px; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .stat-s a { color: inherit; text-underline-offset: 3px; }
-.stat-k { align-self: flex-start; padding: 5px 10px; font-size: 14px; font-weight: 600; letter-spacing: 1.6px; color: var(--cream); background: var(--ink); }
 .stat.key { background: var(--cream); box-shadow: none; }
 .stat.key .stat-n, .stat.key .stat-t, .stat.key .stat-s { color: var(--ink); }
 .stat.key :focus-visible { outline-color: var(--ink); }
