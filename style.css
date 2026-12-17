@@ -133,15 +133,22 @@ button { font: inherit; color: inherit; }
 
 /* Screenshots: three real app screens, side by side (stacked on mobile) */
 .shots { padding: 90px 20px 40px; }
-.shot-row { list-style: none; margin: 0 auto; padding: 0; max-width: 1080px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 64px; justify-items: center; }
-.shot { width: 100%; max-width: 320px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
-.shot .frame { margin-bottom: 14px; }
+.shot-row { list-style: none; margin: 0 auto; padding: 0; max-width: 960px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 72px; }
+.shot { display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center; }
+.shot-tx { display: flex; flex-direction: column; gap: 12px; max-width: 420px; }
+.shot h3 { font-size: clamp(34px, 4vw, 52px); line-height: 0.98; text-wrap: balance; }
+.shot p { color: var(--body); font-size: 18px; }
+.frame { margin-bottom: 14px; }
 .shot h3 { font-size: clamp(30px, 3vw, 38px); line-height: 0.98; text-wrap: balance; }
 .shot p { color: var(--body); font-size: 17px; }
 .frame { position: relative; width: 300px; height: 640px; /* 6px frame + 288x628 screen */ border-radius: 40px; border: 6px solid var(--frame); background: var(--frame); box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45); overflow: hidden; }
 .frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
-@media (min-width: 960px) {
-  .shot-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; align-items: start; }
+@media (min-width: 860px) {
+  .shot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; text-align: left; justify-items: center; }
+  .shot .frame { justify-self: end; }
+  .shot .shot-tx { justify-self: start; }
+  .shot:nth-child(even) .frame { grid-column: 2; grid-row: 1; justify-self: start; }
+  .shot:nth-child(even) .shot-tx { grid-column: 1; grid-row: 1; justify-self: end; text-align: right; }
 }
 
 /* Founder */
