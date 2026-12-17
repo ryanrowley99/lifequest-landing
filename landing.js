@@ -1,42 +1,15 @@
-// Questree landing: waitlist form + the four working copies of app screens.
+// Questree landing.
 (function () {
   'use strict';
-  var SUPABASE_URL = 'https://rfltqamrgldxckcdgbhl.supabase.co';
-  var SUPABASE_KEY = 'sb_publishable_0Uu9MVVwXE4-T8YQimQ-aA_SR5G589O';
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (root, sel) { return root.querySelector(sel); };
   var $$ = function (root, sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
   var fmt = function (n) { return n.toLocaleString('en-GB'); };
 
-  // ---- Waitlist ----
-  $$(document, '[data-join]').forEach(function (form) {
-    var err = form.nextElementSibling;
-    var btn = $(form, 'button');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = (form.email.value || '').trim();
-      err.hidden = true;
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.hidden = false; form.email.focus(); return; }
-      btn.disabled = true;
-      btn.textContent = 'Joining…';
-      fetch(SUPABASE_URL + '/rest/v1/signups', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Prefer: 'return=minimal' },
-        body: JSON.stringify({ email: email })
-      }).then(function (res) {
-        if (res.status !== 201 && res.status !== 409) throw new Error('signup ' + res.status);
-        var done = document.createElement('p');
-        done.className = 'join-done';
-        done.setAttribute('role', 'status');
-        done.textContent = "You're on the list. See you in December.";
-        form.replaceWith(done);
-      }).catch(function () {
-        err.hidden = false;
-        btn.disabled = false;
-        btn.textContent = 'Join the waitlist';
-      });
-    });
-  });
+  // ---- App Store links: one constant, applied to every download button.
+  // Ryan supplies the real Apple ID before release. ----
+  var APP_STORE_URL = 'https://apps.apple.com/app/id__APPLE_ID__';
+  $$(document, '[data-appstore]').forEach(function (a) { a.href = APP_STORE_URL; });
 
   // ---- Quest menu in the year section: tap to log (a tick and the app's
   // +10 XP), tap again to undo. Works with or without the dial. ----
