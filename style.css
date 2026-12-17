@@ -156,7 +156,6 @@ button { font: inherit; color: inherit; }
 /* FAQ */
 .faq { padding: 70px 20px 100px; display: flex; flex-direction: column; align-items: center; gap: 44px; }
 .faq h2 { text-align: center; font-size: clamp(40px, 6vw, 80px); line-height: 0.95; }
-.faq h2 span { color: var(--muted); }
 .faq-list { width: 100%; max-width: 900px; border-bottom: 1px solid var(--rule); }
 .faq details { border-top: 1px solid var(--rule); }
 .faq summary { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 4px; cursor: pointer; font-size: clamp(18px, 1.8vw, 24px); list-style: none; }
@@ -164,6 +163,7 @@ button { font: inherit; color: inherit; }
 .faq summary::after { content: "+"; font-size: 32px; font-weight: 300; line-height: 1; transition: transform 0.2s ease; }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { padding: 0 4px 26px; max-width: 720px; font-size: 18px; line-height: 1.6; color: var(--muted); }
+.faq details p a { color: var(--cream); }
 
 /* Final CTA + footer */
 .join { min-height: 70vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; padding: 90px 20px; text-align: center; }
