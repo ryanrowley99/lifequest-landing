@@ -5,7 +5,7 @@
 
   // ---- App Store links: one constant, applied to every download button.
   // Ryan supplies the real Apple ID before release. ----
-  var APP_STORE_URL = 'https://apps.apple.com/app/id__APPLE_ID__';
+  var APP_STORE_URL = 'https://apps.apple.com/app/id6817432234';
   $$(document, '[data-appstore]').forEach(function (a) { a.href = APP_STORE_URL; });
 
 })();
