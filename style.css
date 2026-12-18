@@ -92,12 +92,14 @@ button { font: inherit; color: inherit; }
 .lede { color: var(--body); font-size: clamp(17px, 1.6vw, 20px); }
 
 /* Header */
-.top { position: absolute; left: 0; right: 0; top: 0; z-index: 5; padding: 20px; display: flex; justify-content: flex-end; }
-.top { pointer-events: none; }
+.top { padding: 14px 20px; display: flex; justify-content: flex-start; }
+.top-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; border-radius: 8px; }
+.top-mark { width: 28px; height: 28px; display: block; }
+.top-word { height: 20px; width: auto; display: block; overflow: visible; }
 
 /* Hero */
 .hero { position: relative; }
-.hero-stage { position: relative; min-height: 100svh; padding: 110px 20px 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; text-align: center; overflow: hidden; }
+.hero-stage { position: relative; min-height: calc(100svh - 56px); padding: 56px 20px 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; text-align: center; overflow: hidden; }
 .hero-rings { position: absolute; left: 50%; top: 46%; width: min(1100px, 170vw); transform: translate(-50%, -50%); pointer-events: none; }
 .wordmark { position: relative; width: min(520px, 76vw); height: auto; overflow: visible; display: block; }
 .hero h1 { position: relative; max-width: 980px; font-size: clamp(42px, 6.6vw, 96px); line-height: 0.94; }
@@ -112,7 +114,6 @@ button { font: inherit; color: inherit; }
 /* App Store badge (Apple's black badge, unmodified) */
 .badge { display: inline-block; line-height: 0; }
 .badge img { display: block; height: 48px; width: auto; }
-.top .badge { pointer-events: auto; }
 
 /* Proof: the only three stats on the page */
 .proof { padding: 90px 20px 40px; display: flex; flex-direction: column; align-items: center; gap: 36px; }
