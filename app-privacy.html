@@ -27,7 +27,7 @@
   <section class="privacy">
     <div class="container">
       <h1>Privacy Policy</h1>
-<p><strong>Questree — mobile app</strong><br>Last updated: 17 December 2026</p>
+<p><strong>Questree — mobile app</strong><br>Last updated: 18 December 2026</p>
 <p>This covers the Questree mobile app. The website has its own policy, <a href="/privacy">here</a>. This one explains what the app collects, how and why, who else handles it, and what you can do about it. It's in plain English on purpose, and one section, "What goes to Anthropic's AI", is worth reading rather than scrolling past.</p>
 <h2>Who we are</h2>
 <p>Questree is run by Rowley Labs Ltd, a company registered in England and Wales (company no. 17527212), registered office 42 Beaumaris Road, Bournemouth, BH11 9FX. Under UK GDPR we are the "data controller": we decide what happens to your data and we're accountable for it.</p>
@@ -59,6 +59,7 @@
   <li>To suggest quests and checkpoints that fit your objective (see the next section).</li>
   <li>To keep the app working and fair: fault-finding, abuse prevention, and fair-use limits on AI suggestions.</li>
   <li>To understand, in aggregate, how many people keep using Questree (for example, how many come back after 7, 14 and 30 days). We do this from the same records, without profiling individuals for any other purpose.</li>
+  <li>To improve the quests Questree suggests, by looking at which goals and quests people choose, in aggregate, never to profile individuals.</li>
   <li>To meet legal obligations: answering your requests and keeping proof that consent was handled properly.</li>
 </ul>
 <p>We don't use your data for advertising, don't sell or rent it, and don't use it to train AI models. Neither do our providers.</p>
@@ -75,12 +76,10 @@
 <p><strong>Questree is not a medical service.</strong> It's a goal and habit app. It doesn't diagnose, treat or give medical advice, and the check-ins are your own ratings, not health measurements. If you're struggling with your mental health, please speak to a qualified professional. In the UK, Samaritans are free on 116 123, any time.</p>
 <p><strong>You can turn AI data sharing off at any time:</strong> Menu → Your data → AI data sharing. Your quests, skills and history stay as they are, and you can turn it back on whenever you like. You don't have to delete your account.</p>
 <p><strong>Check-in data has its own switch.</strong> Before your first check-in is saved, the app asks for your agreement to store it, because mood and energy count as health data. You can withdraw at any time at Menu → Your data → Check-in data.</p>
-<h2>Monitoring copies (Langfuse)</h2>
-<p>Each time Anthropic is used, we keep a record of that request in <strong>Langfuse</strong>, a service that shows us whether the AI part of the app is working and what it costs. Before it's stored we automatically remove email addresses, phone numbers and long number sequences such as card numbers. That removal works on patterns, not meaning, so the substance of what you typed is visible to us in those records. Each record carries a random account ID, not your name or email. We delete these records automatically after 30 days.</p>
 <h2>Our legal basis</h2>
 <ul>
   <li><strong>To provide the app</strong> (account, setup answers, quests, progress, check-ins): performance of our contract with you.</li>
-  <li><strong>To keep the app working, secure and fair, and to measure retention in aggregate:</strong> our legitimate interest in running a reliable service.</li>
+  <li><strong>To keep the app working, secure and fair, to measure retention in aggregate, and to improve the quests we suggest:</strong> our legitimate interest in running a reliable service.</li>
   <li><strong>To send what you type to Anthropic:</strong> your consent, given in the app before anything is sent and withdrawable at any time.</li>
   <li><strong>Mood and energy check-ins, and anything about your health or other sensitive matters that you choose to write:</strong> your explicit consent. For check-ins it is given on their own consent sheet before the first one is saved. For the AI, it is given on the AI data-sharing screen before anything is sent.</li>
 </ul>
@@ -92,7 +91,6 @@
 <tr><td><strong>Supabase</strong> (database)</td><td>Everything in your account: setup answers, objectives, quests, logs, check-ins and notes, saved suggestions, consent records</td><td>European Union (Ireland)</td><td>Data-processing agreement</td></tr>
 <tr><td><strong>Railway</strong> (hosting)</td><td>Runs our server, which passes requests between the app, the database and Anthropic. Sees requests in transit; keeps short-lived server logs</td><td>European Union (Netherlands)</td><td>Data-processing agreement</td></tr>
 <tr><td><strong>Anthropic</strong> (AI)</td><td>The items listed under "What goes to Anthropic's AI"</td><td>United States</td><td>Commercial terms that exclude training on your data; transfer covered by an approved safeguard</td></tr>
-<tr><td><strong>Langfuse</strong> (AI monitoring)</td><td>Redacted records of AI requests</td><td>European Union</td><td>Data-processing agreement</td></tr>
 <tr><td><strong>Expo</strong> (app build and delivery)</td><td>App delivery data only; no access to your account contents</td><td>United States</td><td>Approved safeguard</td></tr>
 <tr><td><strong>Apple</strong> (App Store)</td><td>Distribution of the app. Apple doesn't receive your account contents from us</td><td>United States</td><td>Apple's own terms</td></tr>
 </tbody>
@@ -105,7 +103,6 @@
   <li><strong>Your account and everything in it:</strong> for as long as the account exists.</li>
   <li><strong>After you delete your account:</strong> removed from our live systems immediately and from database backups within 7 days.</li>
   <li><strong>Server logs (Railway):</strong> short-lived, not tied to your account contents.</li>
-  <li><strong>Monitoring records (Langfuse):</strong> 30 days, then deleted.</li>
   <li><strong>Consent records:</strong> while your account exists.</li>
   <li><strong>Emails you send us:</strong> until your question is resolved, then up to 12 months.</li>
 </ul>
