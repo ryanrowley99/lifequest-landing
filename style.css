@@ -124,12 +124,8 @@ button { font: inherit; color: inherit; }
 .stat-t { font-size: 17px; color: var(--body); }
 .stat-s { margin-top: auto; padding-top: 6px; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .stat-s a { color: inherit; text-underline-offset: 3px; }
-.stat.key { background: var(--cream); box-shadow: none; }
-.stat.key .stat-n, .stat.key .stat-t, .stat.key .stat-s { color: var(--ink); }
-.stat.key :focus-visible { outline-color: var(--ink); }
 @media (min-width: 860px) {
-  .stats { grid-template-columns: 1fr 1.18fr 1fr; align-items: stretch; }
-  .stat.key { margin: -14px 0; padding: 40px 28px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
 }
 
 /* Screenshots: three real app screens, side by side (stacked on mobile) */
