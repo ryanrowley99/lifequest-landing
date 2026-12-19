@@ -99,7 +99,7 @@ button { font: inherit; color: inherit; }
 
 /* Hero */
 .hero { position: relative; }
-.hero-stage { position: relative; min-height: calc(100svh - 56px); padding: 56px 20px 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; text-align: center; overflow: hidden; }
+.hero-stage { position: relative; min-height: calc(100svh - 76px); padding: 56px 20px 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; text-align: center; overflow: hidden; }
 .hero-rings { position: absolute; left: 50%; top: 46%; width: min(1100px, 170vw); transform: translate(-50%, -50%); pointer-events: none; }
 .wordmark { position: relative; width: min(520px, 76vw); height: auto; overflow: visible; display: block; }
 .hero h1 { position: relative; max-width: 980px; font-size: clamp(42px, 6.6vw, 96px); line-height: 0.94; }
