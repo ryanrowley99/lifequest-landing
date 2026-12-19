@@ -92,7 +92,7 @@ button { font: inherit; color: inherit; }
 .lede { color: var(--body); font-size: clamp(17px, 1.6vw, 20px); }
 
 /* Header */
-.top { padding: 14px 20px; display: flex; justify-content: flex-start; }
+.top { padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .top-brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; border-radius: 8px; }
 .top-mark { width: 28px; height: 28px; display: block; }
 .top-word { height: 20px; width: auto; display: block; overflow: visible; }
